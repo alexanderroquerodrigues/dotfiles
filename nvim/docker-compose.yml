@@ -1,0 +1,10 @@
+services:
+  nvim:
+    build: .
+    container_name: nvim-go
+    stdin_open: true
+    tty: true
+    volumes:
+      - .:/root/workspace:Z
+
+volumes:
